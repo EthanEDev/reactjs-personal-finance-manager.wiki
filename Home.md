@@ -1,5 +1,3 @@
-# Home
-
 ## Project Overview
 
 Welcome to the **React TypeScript Application** project! This project is a modern web application built with React, TypeScript, and Tailwind CSS v4.0. The goal is to create a scalable and maintainable architecture that leverages the latest front-end development practices.
